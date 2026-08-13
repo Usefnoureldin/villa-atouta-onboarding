@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+.env
+.env.*
+.vercel/
+
+# The public website lives in its own repository (Usefnoureldin/atouta-website)
+# and is cloned here only for reference. It is not part of this project.
+atouta-website/
